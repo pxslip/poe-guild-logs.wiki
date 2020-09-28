@@ -2,5 +2,17 @@ To make calls on your behalf (required as the guild logs API is authenticated) t
 
 1. Visit https://www.pathofexile.com/login and login to your PoE account.
 2. Open the developer tools of your current browser
-    - For Chrome/Edge: Hit F12 > Application Tab > Expand Cookies (under Storage on the left panel) > Click on `https://www.pathofexile.com` > Double click on Value and copy to the application
-    - For Firefox: Hit F12 > Storage Tab > Expand Cookies (in the left panel) > Click on `https://www.pathofexile.com` > Double click on Value and copy to the application
+    - For Chrome/Edge:
+        1. Hit F12
+        2. Application Tab
+        3. Expand Cookies (under Storage on the left panel)
+        4. Click on `https://www.pathofexile.com`
+        5. Locate the cookie named `POESESSID`
+        6. Double click on Value and copy to the application
+    - For Firefox:
+        1. Hit F12
+        2. Storage Tab
+        3. Expand Cookies (in the left panel)
+        4. Click on `https://www.pathofexile.com`
+        5. Locate the cookie named `POESESSID`
+        6. Double click on Value and copy to the application
